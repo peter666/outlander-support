@@ -108,7 +108,6 @@ footer a{color:var(--dim)}
     <a href="#play">How to play</a>
     <a href="#help">Help</a>
     <a href="#privacy">Privacy</a>
-    <a href="#contact">Contact</a>
   </nav>
 </header>
 
@@ -117,8 +116,9 @@ footer a{color:var(--dim)}
   down onto a marked pad — slowly, level, and without running the tanks dry.
   Gravity never stops pulling, your fuel does not come back, and the ground is
   not forgiving.</p>
-  <p>It runs entirely on your device. No account, no internet connection, no
-  data collected. Every piece of art and every sound in the game is generated
+  <p>The game runs entirely on your device and collects no data. The one
+  optional exception is Game Center: sign in and your best run is submitted to a
+  global leaderboard. Every piece of art and every sound in the game is generated
   procedurally by code.</p>
 </section>
 
@@ -159,6 +159,9 @@ footer a{color:var(--dim)}
   </ul>
   <p>A tight pad taken cleanly is worth far more than a wide one taken slowly.
   You get three ships; the levels keep getting harder for as long as you last.</p>
+  <p>Your ten best runs are kept on the device under <strong>High Scores</strong>.
+  If you are signed in to Game Center, each finished run is also submitted to the
+  global <strong>Leaderboard</strong>.</p>
 </section>
 
 <section id="help">
@@ -187,12 +190,15 @@ footer a{color:var(--dim)}
   zones easier to pick out.</p>
 
   <h3>Does it need an internet connection?</h3>
-  <p>No. Outlander never connects to the internet and works entirely offline,
-  including in airplane mode.</p>
+  <p>No. The whole game — every level, your local high scores, all settings —
+  works offline, including in airplane mode. A connection is only used for the
+  optional Game Center leaderboard, and skipping it costs you nothing else.</p>
 
-  <h3>Something is broken, or I have an idea</h3>
-  <p>Get in touch — see <a href="#contact">Contact</a> below. Telling me your
-  iPhone model and iOS version helps a lot.</p>
+  <h3>The leaderboard is empty or will not open</h3>
+  <p>That means you are not signed in to Game Center. Open the Settings app,
+  find <strong>Game Center</strong>, and sign in with your Apple Account. Your
+  local high scores are unaffected either way.</p>
+
 </section>
 
 <section id="privacy">
@@ -201,9 +207,10 @@ footer a{color:var(--dim)}
 
   <div class="callout">
     <p><strong>Outlander does not collect any data.</strong> There are no
-    accounts, no analytics, no advertising, no tracking, and no third-party
-    SDKs. The app never connects to the internet, so nothing you do in it can
-    leave your device.</p>
+    analytics, no advertising, no tracking, and no third-party SDKs. Nothing
+    about you is gathered, stored on a server, or sold.</p>
+    <p>The only thing that ever leaves your device is a leaderboard score, and
+    only if you choose to sign in to Apple&rsquo;s Game Center — see below.</p>
   </div>
 
   <h3>What the app stores</h3>
@@ -219,6 +226,23 @@ footer a{color:var(--dim)}
   by me, and never shared with anyone. The initials are whatever you choose to
   type; nothing requires them to identify you.</p>
 
+  <h3>Game Center (optional)</h3>
+  <p>If you are signed in to Game Center on your iPhone, the app submits your
+  score to a leaderboard when a run ends. That means:</p>
+  <ul>
+    <li>Your score and your <strong>Game Center alias</strong> — the nickname
+    you chose with Apple, not necessarily your real name — become visible to
+    other players on the leaderboard.</li>
+    <li>Game Center is Apple&rsquo;s service. The data is handled by Apple under
+    <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple&rsquo;s
+    Privacy Policy</a>. I receive no personal information about you from it.</li>
+    <li>Nothing else is transmitted — not your settings, not your local scores,
+    not how or when you play.</li>
+  </ul>
+  <p>If you are not signed in, nothing is sent anywhere and no connection is
+  made. The rest of the game is identical either way. You can sign out at any
+  time in the Settings app under Game Center.</p>
+
   <h3>What the app does not do</h3>
   <ul>
     <li>No personal information is collected — no name, email, address, phone
@@ -228,7 +252,8 @@ footer a{color:var(--dim)}
     <li>No advertising identifier is read, and no App Tracking Transparency
     prompt appears, because nothing is tracked.</li>
     <li>No analytics or crash-reporting service is embedded.</li>
-    <li>No data is sold or shared with third parties, because none is collected.</li>
+    <li>No data is sold or shared with anyone. Apart from a Game Center score,
+    nothing is transmitted at all.</li>
   </ul>
 
   <h3>Children</h3>
@@ -253,21 +278,13 @@ footer a{color:var(--dim)}
   <p>If the app ever starts handling data differently, this page will be updated
   and the effective date above changed before the new version ships.</p>
 
-  <h3>Contact</h3>
-  <p>Questions about privacy can go to the address in
-  <a href="#contact">Contact</a> below.</p>
 </section>
 
-<section id="contact">
-  <h2>Contact</h2>
-  <p>Support, bug reports, and questions about this policy:</p>
-  <p class="lede"><a href="mailto:support@redsting.io">support@redsting.io</a></p>
-  <div class="callout info">
-    <p>I read everything, though replies may take a few days. For a bug, please
-    include your iPhone model, your iOS version, and what you were doing when it
-    happened.</p>
-  </div>
-</section>
+<!--
+  No contact address is published here by choice. If you add one later, put it
+  back as its own <section id="contact"> and restore the nav link — Apple
+  generally expects a Support URL to offer some way to reach the developer.
+-->
 
 <footer>
   <p>Outlander: Descent Protocol &middot; Support and privacy policy<br>
